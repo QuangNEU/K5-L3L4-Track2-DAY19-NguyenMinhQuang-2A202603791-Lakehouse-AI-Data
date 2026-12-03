@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603791
 - **Lớp:** K5 · L3/L4 · Track2 · Day19
 - **Repo bài nộp:** `K5-L3L4-Track2-DAY19-NguyenMinhQuang-2A202603791-Lakehouse-AI-Data`
-- **Commit được nộp:** ``
+- **Commit được nộp:** `f3894f6`
 - **Môi trường thực tế:** Windows · Python `3.15.2` · `pytest==8.4.2` · `numpy==2.5.5` (cài trong `.venv`)
 
 ---
